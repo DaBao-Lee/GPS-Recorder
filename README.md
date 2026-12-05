@@ -2,6 +2,12 @@
 
 带时间与 GPS 水印的 Android 相机，同时也是一个 GPS 轨迹记录器，基于 Kotlin + Jetpack Compose + CameraX 开发。
 
+## 下载
+
+[下载最新 APK](https://github.com/DaBao-Lee/GPS-Recorder/releases/latest/download/GPS-Recorder-1.0.apk) · [所有版本](https://github.com/DaBao-Lee/GPS-Recorder/releases)
+
+需要 Android 8.0（API 26）及以上，首次启动请授予相机、麦克风、定位与通知权限。
+
 ## 功能
 
 - **拍照**：拍摄时把时间戳和坐标水印直接烧录进 JPEG，并写入 EXIF（时间、GPS 经纬度与海拔）
