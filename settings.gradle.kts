@@ -28,5 +28,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "get-gps-app"
+rootProject.name = "GPS-Recorder"
 include(":app")
